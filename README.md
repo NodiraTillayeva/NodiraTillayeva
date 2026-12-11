@@ -15,7 +15,6 @@
 <img src="https://img.shields.io/badge/🚀_IAF-Emerging_Space_Leader_2026-2563eb?style=flat-square" />
 <img src="https://img.shields.io/badge/🛰️_IAC_2026-Presenter-9333ea?style=flat-square" />
 <img src="https://img.shields.io/badge/👩‍🚀_UniSat_Uzbekistan-Main_Coordinator-db2777?style=flat-square" />
-<img src="https://img.shields.io/badge/🌟_Huawei_Seeds-Global_Ambassador-dc2626?style=flat-square" />
 <br>
 <img src="https://img.shields.io/badge/Remote_Sensing-0f766e?style=flat-square" />
 <img src="https://img.shields.io/badge/GeoAI-15803d?style=flat-square" />
@@ -60,7 +59,6 @@ I'm an **R&D Engineer at the Center for Space Monitoring and Geoinformation Tech
 | 🎓 **UNOOSA** Executive Short Course in Space Project Management | 2025 |
 | 🌏 **Speaker**, UN Conference on Water Management Using Space Technologies, Costa Rica | 2024 |
 | 🌱 **Call to Action Facilitator**, APFSD Youth Forum, Thailand | 2024 |
-| 🌟 **Global Ambassador**, Huawei Seeds for the Future | 2023–now |
 | 💡 **Technovation Mentor**: team Tecnas won the Senior Division Technology Award | 2023 |
 
 ---

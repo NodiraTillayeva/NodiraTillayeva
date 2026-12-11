@@ -6,11 +6,33 @@
 
 <a href="https://github.com/NodiraTillayeva"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=7C5CFF&center=true&vCenter=true&width=620&lines=R%26D+Engineer+%40+Uzcosmos+Agency+%F0%9F%9B%B0%EF%B8%8F;GeoAI+%C3%97+Earth+Observation+%C3%97+Human+Mobility;IAF+Emerging+Space+Leader+2026+%F0%9F%9A%80;1st+Place+%E2%80%94+IEEE+GRSS+EO4SDG+2026+%F0%9F%A5%87" alt="Typing SVG" /></a>
 
+<img src="https://img.shields.io/badge/📍_Tashkent,_Uzbekistan-1f2937?style=flat-square" />
+<img src="https://img.shields.io/badge/🛰️_Uzcosmos_Agency-R%26D_Engineer-0ea5e9?style=flat-square" />
+<img src="https://img.shields.io/badge/🎓_Nagoya_University-M.Eng._2026-7c3aed?style=flat-square" />
+<img src="https://img.shields.io/badge/🎓_INHA_University-B.E._2023-1e40af?style=flat-square" />
+<br>
+<img src="https://img.shields.io/badge/🥇_IEEE_GRSS_EO4SDG-1st_Place_2026-f59e0b?style=flat-square" />
+<img src="https://img.shields.io/badge/🚀_IAF-Emerging_Space_Leader_2026-2563eb?style=flat-square" />
+<img src="https://img.shields.io/badge/🛰️_IAC_2026-Presenter-9333ea?style=flat-square" />
+<img src="https://img.shields.io/badge/👩‍🚀_UniSat_Uzbekistan-Main_Coordinator-db2777?style=flat-square" />
+<img src="https://img.shields.io/badge/🌟_Huawei_Seeds-Global_Ambassador-dc2626?style=flat-square" />
+<br>
+<img src="https://img.shields.io/badge/Remote_Sensing-0f766e?style=flat-square" />
+<img src="https://img.shields.io/badge/GeoAI-15803d?style=flat-square" />
+<img src="https://img.shields.io/badge/Geo--Foundation_Models-4d7c0f?style=flat-square" />
+<img src="https://img.shields.io/badge/Human_Mobility-b45309?style=flat-square" />
+<img src="https://img.shields.io/badge/Urban_Computing-c2410c?style=flat-square" />
+<img src="https://img.shields.io/badge/Air_Quality-0369a1?style=flat-square" />
+<img src="https://img.shields.io/badge/CubeSats-6d28d9?style=flat-square" />
+<br>
 <a href="https://orcid.org/0009-0003-0959-401X"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white" /></a>
 <a href="https://www.researchgate.net/profile/Nodira-Tillayeva-2"><img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=flat-square&logo=researchgate&logoColor=white" /></a>
 <a href="https://twitter.com/ntillayeva"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" /></a>
 <a href="https://www.instagram.com/narasama.exe/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
 <a href="https://www.artstation.com/narasamaexe"><img src="https://img.shields.io/badge/ArtStation-13AFF0?style=flat-square&logo=artstation&logoColor=white" /></a>
+<a href="https://www.deviantart.com/nadirasama"><img src="https://img.shields.io/badge/DeviantArt-05CC47?style=flat-square&logo=deviantart&logoColor=white" /></a>
+<a href="https://www.hackerrank.com/narasama"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=flat-square&logo=hackerrank&logoColor=white" /></a>
+<a href="https://steamcommunity.com/profiles/76561199005202670/"><img src="https://img.shields.io/badge/Steam-000000?style=flat-square&logo=steam&logoColor=white" /></a>
 <img src="https://komarev.com/ghpvc/?username=NodiraTillayeva&color=blueviolet&style=flat-square" />
 
 </div>

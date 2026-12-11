@@ -4,7 +4,7 @@
 
 # Hi, I'm Nodira (Nara Sama) 🦊
 
-<a href="https://github.com/NodiraTillayeva"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=7C5CFF&center=true&vCenter=true&width=620&lines=R%26D+Engineer+%40+Uzcosmos+Agency+%F0%9F%9B%B0%EF%B8%8F;GeoAI+%C3%97+Earth+Observation+%C3%97+Human+Mobility;IAF+Emerging+Space+Leader+2026+%F0%9F%9A%80;1st+Place+%E2%80%94+IEEE+GRSS+EO4SDG+2026+%F0%9F%A5%87" alt="Typing SVG" /></a>
+<a href="https://github.com/NodiraTillayeva"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=9B1B30&center=true&vCenter=true&width=620&lines=R%26D+Engineer+%40+Uzcosmos+Agency+%F0%9F%9B%B0%EF%B8%8F;GeoAI+%C3%97+Earth+Observation+%C3%97+Human+Mobility;IAF+Emerging+Space+Leader+2026+%F0%9F%9A%80;1st+Place+%E2%80%94+IEEE+GRSS+EO4SDG+2026+%F0%9F%A5%87" alt="Typing SVG" /></a>
 
 <img src="https://img.shields.io/badge/📍_Tashkent,_Uzbekistan-1f2937?style=flat-square" />
 <img src="https://img.shields.io/badge/🛰️_Uzcosmos_Agency-R%26D_Engineer-0ea5e9?style=flat-square" />

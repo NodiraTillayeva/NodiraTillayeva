@@ -1,91 +1,93 @@
 <div align="center">
 
-![Banner](https://github.com/NodiraTillayeva/NodiraTillayeva/blob/main/bannerBigger.png)
+<img src="./bannerBigger.png" alt="Banner" width="100%" />
 
-# Hi, I'm Nodira (Nara Sama) 🦊
+<h1>Hi, I'm Nodira (Nara Sama) 🦊</h1>
 
-<a href="https://github.com/NodiraTillayeva"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=9B1B30&center=true&vCenter=true&width=620&lines=R%26D+Engineer+%40+Uzcosmos+Agency+%F0%9F%9B%B0%EF%B8%8F;GeoAI+%C3%97+Earth+Observation+%C3%97+Human+Mobility;IAF+Emerging+Space+Leader+2026+%F0%9F%9A%80;1st+Place+%E2%80%94+IEEE+GRSS+EO4SDG+2026+%F0%9F%A5%87" alt="Typing SVG" /></a>
+<a href="https://narasama.org"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=E0577A&center=true&vCenter=true&width=620&lines=R%26D+Engineer+%40+Uzcosmos+Agency+%F0%9F%9B%B0%EF%B8%8F;GeoAI+%C3%97+Earth+Observation+%C3%97+Human+Mobility;IAF+Emerging+Space+Leader+2026+%F0%9F%9A%80;1st+Place+%E2%80%94+IEEE+GRSS+EO4SDG+2026+%F0%9F%A5%87;UNISEC-Global+POC+for+Uzbekistan+%F0%9F%8C%90" alt="Typing SVG" /></a>
 
-<img src="https://img.shields.io/badge/📍_Tashkent,_Uzbekistan-1f2937?style=flat-square" />
-<img src="https://img.shields.io/badge/🛰️_Uzcosmos_Agency-R%26D_Engineer-0ea5e9?style=flat-square" />
-<img src="https://img.shields.io/badge/🎓_Nagoya_University-M.Eng._2026-7c3aed?style=flat-square" />
-<img src="https://img.shields.io/badge/🎓_INHA_University-B.E._2023-1e40af?style=flat-square" />
-<br>
-<img src="https://img.shields.io/badge/🥇_IEEE_GRSS_EO4SDG-1st_Place_2026-f59e0b?style=flat-square" />
-<img src="https://img.shields.io/badge/🚀_IAF-Emerging_Space_Leader_2026-2563eb?style=flat-square" />
-<img src="https://img.shields.io/badge/🛰️_IAC_2026-Presenter-9333ea?style=flat-square" />
-<img src="https://img.shields.io/badge/👩‍🚀_UniSat_Uzbekistan-Main_Coordinator-db2777?style=flat-square" />
-<br>
-<img src="https://img.shields.io/badge/Remote_Sensing-0f766e?style=flat-square" />
-<img src="https://img.shields.io/badge/GeoAI-15803d?style=flat-square" />
-<img src="https://img.shields.io/badge/Geo--Foundation_Models-4d7c0f?style=flat-square" />
-<img src="https://img.shields.io/badge/Human_Mobility-b45309?style=flat-square" />
-<img src="https://img.shields.io/badge/Urban_Computing-c2410c?style=flat-square" />
-<img src="https://img.shields.io/badge/Air_Quality-0369a1?style=flat-square" />
-<img src="https://img.shields.io/badge/CubeSats-6d28d9?style=flat-square" />
-<br>
-<a href="https://narasama.org"><img src="https://img.shields.io/badge/narasama.org-2f7d32?style=flat-square&logo=googlechrome&logoColor=white" /></a>
-<a href="https://orcid.org/0009-0003-0959-401X"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white" /></a>
-<a href="https://www.researchgate.net/profile/Nodira-Tillayeva-2"><img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=flat-square&logo=researchgate&logoColor=white" /></a>
-<a href="https://twitter.com/ntillayeva"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" /></a>
-<a href="https://www.instagram.com/narasama.exe/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
-<a href="https://www.artstation.com/narasamaexe"><img src="https://img.shields.io/badge/ArtStation-13AFF0?style=flat-square&logo=artstation&logoColor=white" /></a>
-<a href="https://www.deviantart.com/nadirasama"><img src="https://img.shields.io/badge/DeviantArt-05CC47?style=flat-square&logo=deviantart&logoColor=white" /></a>
-<a href="https://www.hackerrank.com/narasama"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=flat-square&logo=hackerrank&logoColor=white" /></a>
-<a href="https://steamcommunity.com/profiles/76561199005202670/"><img src="https://img.shields.io/badge/Steam-000000?style=flat-square&logo=steam&logoColor=white" /></a>
-<img src="https://komarev.com/ghpvc/?username=NodiraTillayeva&color=blueviolet&style=flat-square" />
+I teach satellites to understand how people actually live in cities, by fusing Earth observation with human mobility data. 🌍🛰️
+
+<img src="https://img.shields.io/badge/📍_Tashkent,_Uzbekistan-161b22?style=flat-square" />
+<img src="https://img.shields.io/badge/🛰️_Uzcosmos_Agency-R%26D_Engineer-0e4a6e?style=flat-square&labelColor=161b22" />
+<img src="https://img.shields.io/badge/🎓_Nagoya_University-M.Eng._2026-4c1d95?style=flat-square&labelColor=161b22" />
+<img src="https://img.shields.io/badge/🎓_INHA_University-B.E._2023-1e3a8a?style=flat-square&labelColor=161b22" />
+<img src="https://komarev.com/ghpvc/?username=NodiraTillayeva&color=7c3aed&style=flat-square&label=profile+views" />
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" height="6" />
 
-### 👩‍🔬 About me
+## 🦊 About Me
 
-I'm an **R&D Engineer at the Center for Space Monitoring and Geoinformation Technologies (Uzcosmos Agency)** in Tashkent, building satellite-based monitoring solutions. I hold an M.Eng. from **Nagoya University** (Ubiquitous Computing Lab), where I developed **BIES**, a framework that fuses Earth observation with human mobility data to understand how cities are actually used.
+<img align="right" width="360" src="./assets/orbit.svg" alt="Satellite orbiting Earth" />
 
-- 🛰️ **Now:** satellite monitoring & GeoAI at Uzcosmos Agency
-- 🌐 **Also:** UNISEC-Global Point of Contact for Uzbekistan
-- 👩‍🚀 **And:** Main Coordinator of **UniSat Uzbekistan**, a nanosatellite programme for young women
-- 🔬 **Interests:** Earth observation · geo-foundation models · human mobility · air quality · CubeSats
-- 🎨 **Fun fact:** I'm also a digital artist (see ArtStation!)
+🛰️ R&D Engineer at the **Center for Space Monitoring and Geoinformation Technologies, Uzcosmos Agency**, building satellite-based monitoring solutions.
 
----
+🎓 M.Eng. from **Nagoya University** (Ubiquitous Computing Lab), where I built **BIES**, a framework that fuses satellite imagery with mobility data.
 
-### 🏆 Highlights
+🌐 **UNISEC-Global Point of Contact** for Uzbekistan.
 
-| Achievement | Year |
-|---|---|
-| 🥇 **1st Place**, IEEE GRSS REACT EO4SDG Competition | 2026 |
-| 🚀 **IAF Emerging Space Leader** | 2026 |
-| 🛰️ **Paper at IAC 2026**, 77th International Astronautical Congress, Antalya | 2026 |
-| 🎓 **UNOOSA** Executive Short Course in Space Project Management | 2025 |
-| 🌏 **Speaker**, UN Conference on Water Management Using Space Technologies, Costa Rica | 2024 |
-| 🌱 **Call to Action Facilitator**, APFSD Youth Forum, Thailand | 2024 |
-| 💡 **Technovation Mentor**: team Tecnas won the Senior Division Technology Award | 2023 |
+👩‍🚀 Main Coordinator of **UniSat Uzbekistan**, a nanosatellite programme for young women.
 
----
+🔬 Into Earth observation, geo-foundation models, human mobility, air quality and CubeSats.
 
-### 🚀 Featured Projects
+🎨 Also a digital artist, so check out my ArtStation!
+
+#### 📡 Reach me on
+
+<a href="https://narasama.org"><img src="https://img.shields.io/badge/narasama.org-161b22?style=for-the-badge&logo=googlechrome&logoColor=4ade80" /></a>
+<a href="https://www.linkedin.com/in/nodira-tillayeva-972506198/"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" /></a>
+<a href="https://scholar.google.com/citations?user=xLi65KcAAAAJ"><img src="https://img.shields.io/badge/Scholar-161b22?style=for-the-badge&logo=googlescholar&logoColor=4285F4" /></a>
+<a href="https://orcid.org/0009-0003-0959-401X"><img src="https://img.shields.io/badge/ORCID-161b22?style=for-the-badge&logo=orcid&logoColor=A6CE39" /></a>
+<a href="https://www.researchgate.net/profile/Nodira-Tillayeva-2"><img src="https://img.shields.io/badge/ResearchGate-161b22?style=for-the-badge&logo=researchgate&logoColor=00CCBB" /></a>
+<a href="https://nagoya-u.academia.edu/NodiraTillayeva"><img src="https://img.shields.io/badge/Academia-161b22?style=for-the-badge&logo=academia&logoColor=white" /></a>
+<a href="https://twitter.com/ntillayeva"><img src="https://img.shields.io/badge/X-161b22?style=for-the-badge&logo=x&logoColor=white" /></a>
+<a href="https://www.instagram.com/narasama.exe/"><img src="https://img.shields.io/badge/Instagram-161b22?style=for-the-badge&logo=instagram&logoColor=E4405F" /></a>
+<a href="https://www.artstation.com/narasamaexe"><img src="https://img.shields.io/badge/ArtStation-161b22?style=for-the-badge&logo=artstation&logoColor=13AFF0" /></a>
+<a href="https://www.deviantart.com/nadirasama"><img src="https://img.shields.io/badge/DeviantArt-161b22?style=for-the-badge&logo=deviantart&logoColor=05CC47" /></a>
+<a href="https://www.hackerrank.com/narasama"><img src="https://img.shields.io/badge/HackerRank-161b22?style=for-the-badge&logo=hackerrank&logoColor=00EA64" /></a>
+<a href="https://steamcommunity.com/profiles/76561199005202670/"><img src="https://img.shields.io/badge/Steam-161b22?style=for-the-badge&logo=steam&logoColor=white" /></a>
+
+<br clear="right" />
+
+<img src="./assets/divider.svg" width="100%" height="6" />
+
+## 🏆 Highlights
+
+| | Achievement | Year |
+|:-:|---|:-:|
+| 🥇 | **1st Place**, IEEE GRSS REACT EO4SDG Competition | 2026 |
+| 🚀 | **IAF Emerging Space Leader**, first from Uzbekistan | 2026 |
+| 🛰️ | **Paper at IAC 2026**, 77th International Astronautical Congress, Antalya | 2026 |
+| 🎓 | **UNOOSA** Executive Short Course in Space Project Management | 2025 |
+| 🌏 | **Speaker**, UN Conference on Water Management Using Space Technologies, Costa Rica | 2024 |
+| 🌱 | **Call to Action Facilitator**, APFSD Youth Forum, Thailand | 2024 |
+| 💡 | **Technovation Mentor**, team Tecnas won the Senior Division Technology Award | 2023 |
+
+<img src="./assets/divider.svg" width="100%" height="6" />
+
+## 🚀 Featured Projects
 
 <div align="center">
 
 [<img src='https://github.com/NodiraTillayeva/ArcGis/blob/main/GisButon.png' alt='ArcGIS Project' height='110'>](https://github.com/NodiraTillayeva/ArcGis)
 [<img src="https://github.com/NodiraTillayeva/OverpassTurboImplementation/blob/main/output-onlinegiftools.gif" alt="Overpass Turbo" height="110">](https://github.com/NodiraTillayeva/OverpassTurboImplementation)
-[<img src='https://github.com/NodiraTillayeva/NodiraTillayeva/blob/main/Frame%202.png' alt='ERA5 Analysis' height='110'>](https://github.com/NodiraTillayeva/ERA5Analysis)
+[<img src='./Frame%202.png' alt='ERA5 Analysis' height='110'>](https://github.com/NodiraTillayeva/ERA5Analysis)
 [<img src='https://github.com/user-attachments/assets/df458584-8a03-429e-be46-90719cc09bcb' alt='Earth Engine' height='110'>](https://ee-my-username-nara-sama123.projects.earthengine.app/view/uzbekistan)
 
 </div>
 
-| Project | What it does |
-|---|---|
-| 🌍 [**BIES**](https://github.com/NodiraTillayeva/BIES-Behaviour-Informed-Environmental-Suitability) | Satellite imagery + mobility data → behavior-aware site suitability maps (IAC 2026) |
-| 🧳 [**Steply**](https://github.com/NodiraTillayeva/Steply) | Travel app that plans itineraries from mobility patterns and comfort indices |
-| 💨 [**Nafas**](https://github.com/NodiraTillayeva/TechnovationTozaHavo) | Portable air-quality sensor keychains feeding a live city map |
-| 🛰️ [**UniSat**](https://github.com/NodiraTillayeva/UniSatelite) | Nanosatellite STEM programme for girls in Uzbekistan |
+| | Project | What it does |
+|:-:|---|---|
+| 🌍 | [**BIES**](https://github.com/NodiraTillayeva/BIES-Behaviour-Informed-Environmental-Suitability) | Satellite imagery + mobility data → behavior-aware site suitability maps (IAC 2026) |
+| 🧳 | [**Steply**](https://github.com/NodiraTillayeva/Steply) | Travel app that plans itineraries from mobility patterns and comfort indices |
+| 💨 | [**Nafas**](https://github.com/NodiraTillayeva/TechnovationTozaHavo) | Portable air-quality sensor keychains feeding a live city map |
+| 🛰️ | [**UniSat**](https://github.com/NodiraTillayeva/UniSatelite) | Nanosatellite STEM programme for girls in Uzbekistan |
 
----
+<img src="./assets/divider.svg" width="100%" height="6" />
 
-### 📚 Publications
+## 📚 Publications
 
 <table>
   <tr>
@@ -112,31 +114,50 @@ I'm an **R&D Engineer at the Center for Space Monitoring and Geoinformation Tech
   </tr>
 </table>
 
-📄 **Conference:** *Human-Informed Environmental Models for Site Suitability and Sustainable Urban Infrastructure Using Earth Observation and Mobility Data*, IAC 2026, Antalya (IAC-26-B1.IP.61)
+📄 **Conference paper**, *Human-Informed Environmental Models for Site Suitability and Sustainable Urban Infrastructure Using Earth Observation and Mobility Data*, IAC 2026, Antalya (IAC-26-B1.IP.61)
 
----
-
-### 🛠️ Tech Stack
+<img src="./assets/divider.svg" width="100%" height="6" />
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,r,julia,cpp,java,js,ts,dart,flutter,flask,django,postgres,mysql,aws,arduino,git,linux&perline=9" />
+## 🧰 Languages & Tools I've Had My Hands On
 
-<br><br>
+<img src="https://skillicons.dev/icons?i=python,r,julia,c,cpp,java,js,ts,html,css,dart,flutter,flask,django,postgres,mysql,aws,cloudflare,arduino,unity,latex,git,github,linux,vscode&perline=9&theme=dark" />
 
-<img src="https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=for-the-badge&logo=googleearth&logoColor=white" />
-<img src="https://img.shields.io/badge/ArcGIS_Pro-2C7AC3?style=for-the-badge&logo=esri&logoColor=white" />
-<img src="https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white" />
-<img src="https://img.shields.io/badge/STM32_%2F_ESP32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" />
-<img src="https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white" />
+## 🛠️ Tech Stack
+
+**🌍 Earth Observation & GIS**<br>
+<img src="https://img.shields.io/badge/Google_Earth_Engine-161b22?style=for-the-badge&logo=googleearth&logoColor=4285F4" />
+<img src="https://img.shields.io/badge/ArcGIS_Pro-161b22?style=for-the-badge&logo=esri&logoColor=2C7AC3" />
+<img src="https://img.shields.io/badge/QGIS-161b22?style=for-the-badge&logo=qgis&logoColor=8BC34A" />
+<img src="https://img.shields.io/badge/OpenStreetMap-161b22?style=for-the-badge&logo=openstreetmap&logoColor=7EBC6F" />
+
+**🧠 Machine Learning & Data**<br>
+<img src="https://img.shields.io/badge/🛰️_Satellite_Foundation_Models-161b22?style=for-the-badge" />
+<img src="https://img.shields.io/badge/👁️_Computer_Vision-161b22?style=for-the-badge" />
+<img src="https://img.shields.io/badge/🔗_Multimodal_Learning-161b22?style=for-the-badge" />
+<img src="https://img.shields.io/badge/NumPy-161b22?style=for-the-badge&logo=numpy&logoColor=4DABCF" />
+
+**🔧 Hardware & Space**<br>
+<img src="https://img.shields.io/badge/STM32-161b22?style=for-the-badge&logo=stmicroelectronics&logoColor=03A9F4" />
+<img src="https://img.shields.io/badge/ESP32-161b22?style=for-the-badge&logo=espressif&logoColor=E7352C" />
+<img src="https://img.shields.io/badge/KiCad-161b22?style=for-the-badge&logo=kicad&logoColor=6B8CFF" />
+<img src="https://img.shields.io/badge/Onshape-161b22?style=for-the-badge&logo=onshape&logoColor=80C4FF" />
+<img src="https://img.shields.io/badge/ROS-161b22?style=for-the-badge&logo=ros&logoColor=white" />
+<img src="https://img.shields.io/badge/Ansys-161b22?style=for-the-badge&logo=ansys&logoColor=FFB71B" />
+<img src="https://img.shields.io/badge/3D_Printing-161b22?style=for-the-badge&logo=prusa3d&logoColor=FA6831" />
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" height="6" />
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=NodiraTillayeva&theme=tokyonight&hide_border=true" />
+## 📊 GitHub Activity
+
+<img src="https://streak-stats.demolab.com?user=NodiraTillayeva&theme=tokyonight&hide_border=true&background=0D1117" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=NodiraTillayeva&theme=tokyo-night&hide_border=true&area=true&bg_color=0D1117" width="100%" />
 
 <br><br>
 
@@ -144,6 +165,8 @@ I'm an **R&D Engineer at the Center for Space Monitoring and Geoinformation Tech
   Your browser does not support the video tag.
 </video>
 
-*Thanks for stopping by! Let's collaborate on something amazing.* 🦊
+<br><br>
+
+<img src="./assets/footer.svg" width="100%" alt="Night sky over Tashkent with a fox watching satellites" />
 
 </div>

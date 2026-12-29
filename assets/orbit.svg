@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320">
+<defs>
+  <radialGradient id="sky" cx="50%" cy="45%" r="75%">
+    <stop offset="0" stop-color="#1c1f3f"/><stop offset="1" stop-color="#0d1117"/>
+  </radialGradient>
+  <radialGradient id="earth" cx="35%" cy="32%" r="75%">
+    <stop offset="0" stop-color="#5fd0ff"/><stop offset="0.55" stop-color="#1f6fd1"/><stop offset="1" stop-color="#0a2556"/>
+  </radialGradient>
+  <radialGradient id="glow">
+    <stop offset="0.55" stop-color="#4fc3f7" stop-opacity="0.35"/><stop offset="1" stop-color="#4fc3f7" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="shade" x1="0" x2="1">
+    <stop offset="0.45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.55"/>
+  </linearGradient>
+  <clipPath id="ec"><circle cx="200" cy="165" r="70"/></clipPath>
+  <mask id="moonmask"><circle cx="340" cy="55" r="16" fill="#fff"/><circle cx="348" cy="49" r="14" fill="#000"/></mask>
+</defs>
+<style>
+  .tw{animation:tw 3s ease-in-out infinite}
+  @keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
+  .drift{animation:drift 22s linear infinite}
+  @keyframes drift{from{transform:translateX(0)}to{transform:translateX(-280px)}}
+  .ping{animation:ping 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}
+  .ping2{animation-delay:1.2s}
+  @keyframes ping{0%{transform:scale(.2);opacity:.9}100%{transform:scale(1.8);opacity:0}}
+  .float{animation:float 5s ease-in-out infinite}
+  @keyframes float{50%{transform:translateY(-6px)}}
+  .blink{animation:blink 1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+  .led{animation:blink 1.4s steps(1) infinite}
+</style>
+<rect width="400" height="320" rx="18" fill="url(#sky)"/>
+  <circle class="tw" cx="132.4" cy="52.0" r="1.25" fill="#ffffff" style="animation-delay:3.29s;animation-duration:2.42s"/>
+  <circle class="tw" cx="231.8" cy="273.6" r="0.81" fill="#ffffff" style="animation-delay:1.73s;animation-duration:2.36s"/>
+  <circle class="tw" cx="42.8" cy="132.0" r="1.43" fill="#ffffff" style="animation-delay:3.79s;animation-duration:3.65s"/>
+  <circle class="tw" cx="231.9" cy="26.1" r="1.19" fill="#ffffff" style="animation-delay:3.91s;animation-duration:2.31s"/>
+  <circle class="tw" cx="337.7" cy="92.6" r="0.74" fill="#ffffff" style="animation-delay:2.28s;animation-duration:3.49s"/>
+  <circle class="tw" cx="269.9" cy="38.1" r="1.17" fill="#c4b5fd" style="animation-delay:1.49s;animation-duration:3.46s"/>
+  <circle class="tw" cx="32.1" cy="25.4" r="0.81" fill="#fde68a" style="animation-delay:3.11s;animation-duration:3.27s"/>
+  <circle class="tw" cx="362.6" cy="113.6" r="0.85" fill="#c4b5fd" style="animation-delay:2.8s;animation-duration:2.76s"/>
+  <circle class="tw" cx="228.6" cy="161.4" r="1.48" fill="#fde68a" style="animation-delay:1.15s;animation-duration:4.45s"/>
+  <circle class="tw" cx="53.3" cy="130.1" r="1.36" fill="#c4b5fd" style="animation-delay:3.73s;animation-duration:3.17s"/>
+  <circle class="tw" cx="377.4" cy="30.7" r="1.16" fill="#93c5fd" style="animation-delay:1.36s;animation-duration:3.01s"/>
+  <circle class="tw" cx="198.7" cy="240.7" r="0.67" fill="#ffffff" style="animation-delay:3.78s;animation-duration:3.29s"/>
+  <circle class="tw" cx="263.0" cy="25.7" r="1.3" fill="#fde68a" style="animation-delay:1.14s;animation-duration:3.09s"/>
+  <circle class="tw" cx="264.8" cy="14.6" r="1.06" fill="#c4b5fd" style="animation-delay:2.44s;animation-duration:3.34s"/>
+  <circle class="tw" cx="91.8" cy="91.9" r="1.34" fill="#fde68a" style="animation-delay:1.56s;animation-duration:4.2s"/>
+  <circle class="tw" cx="38.9" cy="139.2" r="1.15" fill="#c4b5fd" style="animation-delay:3.28s;animation-duration:4.19s"/>
+  <circle class="tw" cx="114.9" cy="129.3" r="0.96" fill="#fde68a" style="animation-delay:3.83s;animation-duration:2.55s"/>
+  <circle class="tw" cx="75.7" cy="75.7" r="0.83" fill="#fde68a" style="animation-delay:3.32s;animation-duration:2.62s"/>
+  <circle class="tw" cx="116.3" cy="50.5" r="1.13" fill="#93c5fd" style="animation-delay:3.81s;animation-duration:3.79s"/>
+  <circle class="tw" cx="205.9" cy="188.3" r="1.28" fill="#ffffff" style="animation-delay:1.83s;animation-duration:4.2s"/>
+  <circle class="tw" cx="373.5" cy="206.7" r="1.16" fill="#fde68a" style="animation-delay:1.6s;animation-duration:2.44s"/>
+  <circle class="tw" cx="251.6" cy="26.2" r="0.67" fill="#c4b5fd" style="animation-delay:1.76s;animation-duration:2.45s"/>
+  <circle class="tw" cx="238.7" cy="37.9" r="1.17" fill="#ffffff" style="animation-delay:3.8s;animation-duration:3.61s"/>
+  <circle class="tw" cx="35.0" cy="68.7" r="0.98" fill="#93c5fd" style="animation-delay:3.82s;animation-duration:3.59s"/>
+  <circle class="tw" cx="190.1" cy="41.7" r="1.09" fill="#fde68a" style="animation-delay:1.92s;animation-duration:2.92s"/>
+  <circle class="tw" cx="63.3" cy="226.9" r="1.34" fill="#fde68a" style="animation-delay:3.32s;animation-duration:2.57s"/>
+  <circle class="tw" cx="16.9" cy="285.7" r="1.13" fill="#c4b5fd" style="animation-delay:2.76s;animation-duration:4.3s"/>
+  <circle class="tw" cx="299.1" cy="95.0" r="1.24" fill="#ffffff" style="animation-delay:2.78s;animation-duration:2.8s"/>
+  <circle class="tw" cx="148.8" cy="56.8" r="1.37" fill="#93c5fd" style="animation-delay:2.55s;animation-duration:3.61s"/>
+  <circle class="tw" cx="310.7" cy="229.4" r="0.8" fill="#c4b5fd" style="animation-delay:3.27s;animation-duration:3.9s"/>
+  <circle class="tw" cx="95.1" cy="159.2" r="0.96" fill="#ffffff" style="animation-delay:3.96s;animation-duration:4.02s"/>
+  <circle class="tw" cx="189.3" cy="64.5" r="1.21" fill="#93c5fd" style="animation-delay:1.79s;animation-duration:4.36s"/>
+  <circle class="tw" cx="387.4" cy="286.9" r="0.96" fill="#c4b5fd" style="animation-delay:0.41s;animation-duration:3.28s"/>
+  <circle class="tw" cx="137.7" cy="148.9" r="1.59" fill="#ffffff" style="animation-delay:1.92s;animation-duration:3.7s"/>
+<g class="float"><circle cx="340" cy="55" r="16" fill="#fef3c7" mask="url(#moonmask)"/></g>
+<circle cx="200" cy="165" r="105" fill="url(#glow)"/>
+<circle cx="200" cy="165" r="70" fill="url(#earth)"/>
+<g clip-path="url(#ec)"><g class="drift" fill="#34d399" fill-opacity="0.9">
+  <path d="M140,120 q20,-14 40,-4 q12,10 4,22 q-10,8 -6,20 q-8,14 -22,6 q-6,-14 -18,-16 q-10,-14 2,-28z"/>
+  <path d="M205,110 q24,-6 40,6 q10,14 -6,20 q-18,2 -22,14 q-12,-4 -14,-18 q-6,-14 2,-22z"/>
+  <path d="M190,180 q16,-6 26,6 q6,18 -6,30 q-14,6 -18,-8 q-8,-14 -2,-28z"/>
+  <path d="M250,170 q14,-4 18,8 q-2,12 -14,10 q-10,-6 -4,-18z"/>
+  <path d="M420,120 q20,-14 40,-4 q12,10 4,22 q-10,8 -6,20 q-8,14 -22,6 q-6,-14 -18,-16 q-10,-14 2,-28z"/>
+  <path d="M485,110 q24,-6 40,6 q10,14 -6,20 q-18,2 -22,14 q-12,-4 -14,-18 q-6,-14 2,-22z"/>
+  <path d="M470,180 q16,-6 26,6 q6,18 -6,30 q-14,6 -18,-8 q-8,-14 -2,-28z"/>
+  <path d="M530,170 q14,-4 18,8 q-2,12 -14,10 q-10,-6 -4,-18z"/>
+</g>
+<g fill="#fff" fill-opacity="0.5" class="drift" style="animation-duration:34s">
+  <ellipse cx="170" cy="140" rx="18" ry="3"/><ellipse cx="230" cy="190" rx="22" ry="3"/>
+  <ellipse cx="450" cy="140" rx="18" ry="3"/><ellipse cx="510" cy="190" rx="22" ry="3"/>
+</g></g>
+<circle cx="200" cy="165" r="70" fill="url(#shade)"/>
+<!-- Tashkent marker -->
+<circle class="ping" cx="222" cy="142" r="7" fill="none" stroke="#f472b6" stroke-width="1.5"/>
+<circle class="ping ping2" cx="222" cy="142" r="7" fill="none" stroke="#f472b6" stroke-width="1.5"/>
+<circle cx="222" cy="142" r="3" fill="#f472b6"/>
+<g transform="rotate(-14 200 165)">
+  <ellipse cx="200" cy="165" rx="150" ry="46" fill="none" stroke="#a78bfa" stroke-opacity="0.45" stroke-dasharray="4 6"/>
+  <g>
+    <g transform="scale(0.9)">
+      <rect x="-27" y="-5" width="17" height="10" rx="1.5" fill="#3b82f6" stroke="#93c5fd" stroke-width="1"/>
+      <rect x="10" y="-5" width="17" height="10" rx="1.5" fill="#3b82f6" stroke="#93c5fd" stroke-width="1"/>
+      <line x1="-10" y1="0" x2="10" y2="0" stroke="#cbd5e1" stroke-width="2"/>
+      <rect x="-7" y="-7" width="14" height="14" rx="3" fill="#e5e7eb"/>
+      <rect x="-4" y="-4" width="8" height="8" rx="2" fill="#f59e0b"/>
+      <circle class="led" cx="0" cy="-10" r="1.8" fill="#4ade80"/>
+    </g>
+    <animateMotion dur="14s" repeatCount="indefinite" path="M50,165 a150,46 0 1,0 300,0 a150,46 0 1,0 -300,0"/>
+  </g>
+</g>
+<text x="24" y="296" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#9ca3af">&gt; scanning earth from orbit<tspan class="blink" fill="#f472b6">_</tspan></text>
+</svg>

@@ -4,7 +4,7 @@
 
 <h1>Hi, I'm Nodira (Nara Sama) 🦊</h1>
 
-<a href="https://narasama.org"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=E0577A&center=true&vCenter=true&width=620&lines=R%26D+Engineer+%40+Uzcosmos+Agency+%F0%9F%9B%B0%EF%B8%8F;GeoAI+%C3%97+Earth+Observation+%C3%97+Human+Mobility;IAF+Emerging+Space+Leader+2026+%F0%9F%9A%80;1st+Place+%E2%80%94+IEEE+GRSS+EO4SDG+2026+%F0%9F%A5%87;UNISEC-Global+POC+for+Uzbekistan+%F0%9F%8C%90" alt="Typing SVG" /></a>
+<a href="https://narasama.org"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=8B7CFF&center=true&vCenter=true&width=620&lines=R%26D+Engineer+%40+Uzcosmos+Agency+%F0%9F%9B%B0%EF%B8%8F;GeoAI+%C3%97+Earth+Observation+%C3%97+Human+Mobility;IAF+Emerging+Space+Leader+2026+%F0%9F%9A%80;1st+Place+%E2%80%94+IEEE+GRSS+EO4SDG+2026+%F0%9F%A5%87;UNISEC-Global+POC+for+Uzbekistan+%F0%9F%8C%90" alt="Typing SVG" /></a>
 
 I teach satellites to understand how people actually live in cities, by fusing Earth observation with human mobility data. 🌍🛰️
 
@@ -55,7 +55,7 @@ I teach satellites to understand how people actually live in cities, by fusing E
 
 ## 🏆 Highlights
 
-| | Achievement | Year |
+| | Achievement<br><img src="./assets/spacer.svg" width="100%" height="1" /> | Year |
 |:-:|---|:-:|
 | 🥇 | **1st Place**, IEEE GRSS REACT EO4SDG Competition | 2026 |
 | 🚀 | **IAF Emerging Space Leader**, first from Uzbekistan | 2026 |
@@ -78,7 +78,7 @@ I teach satellites to understand how people actually live in cities, by fusing E
 
 </div>
 
-| | Project | What it does |
+| | Project | What it does<br><img src="./assets/spacer.svg" width="100%" height="1" /> |
 |:-:|---|---|
 | 🌍 | [**BIES**](https://github.com/NodiraTillayeva/BIES-Behaviour-Informed-Environmental-Suitability) | Satellite imagery + mobility data → behavior-aware site suitability maps (IAC 2026) |
 | 🧳 | [**Steply**](https://github.com/NodiraTillayeva/Steply) | Travel app that plans itineraries from mobility patterns and comfort indices |

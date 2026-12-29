@@ -37,7 +37,7 @@ I teach satellites to understand how people actually live in cities, by fusing E
 #### 📡 Reach me on
 
 <a href="https://narasama.org"><img src="https://img.shields.io/badge/narasama.org-161b22?style=for-the-badge&logo=googlechrome&logoColor=4ade80" /></a>
-<a href="https://www.linkedin.com/in/nodira-tillayeva-972506198/"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" /></a>
+<a href="https://www.linkedin.com/in/nodira-tillayeva-972506198/"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzBBNjZDMiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" /></a>
 <a href="https://scholar.google.com/citations?user=xLi65KcAAAAJ"><img src="https://img.shields.io/badge/Scholar-161b22?style=for-the-badge&logo=googlescholar&logoColor=4285F4" /></a>
 <a href="https://orcid.org/0009-0003-0959-401X"><img src="https://img.shields.io/badge/ORCID-161b22?style=for-the-badge&logo=orcid&logoColor=A6CE39" /></a>
 <a href="https://www.researchgate.net/profile/Nodira-Tillayeva-2"><img src="https://img.shields.io/badge/ResearchGate-161b22?style=for-the-badge&logo=researchgate&logoColor=00CCBB" /></a>
@@ -142,10 +142,10 @@ I teach satellites to understand how people actually live in cities, by fusing E
 <img src="https://img.shields.io/badge/STM32-161b22?style=for-the-badge&logo=stmicroelectronics&logoColor=03A9F4" />
 <img src="https://img.shields.io/badge/ESP32-161b22?style=for-the-badge&logo=espressif&logoColor=E7352C" />
 <img src="https://img.shields.io/badge/KiCad-161b22?style=for-the-badge&logo=kicad&logoColor=6B8CFF" />
-<img src="https://img.shields.io/badge/Onshape-161b22?style=for-the-badge&logo=onshape&logoColor=80C4FF" />
+<img src="https://img.shields.io/badge/⚙️_Onshape-161b22?style=for-the-badge" />
 <img src="https://img.shields.io/badge/ROS-161b22?style=for-the-badge&logo=ros&logoColor=white" />
 <img src="https://img.shields.io/badge/Ansys-161b22?style=for-the-badge&logo=ansys&logoColor=FFB71B" />
-<img src="https://img.shields.io/badge/3D_Printing-161b22?style=for-the-badge&logo=prusa3d&logoColor=FA6831" />
+<img src="https://img.shields.io/badge/🖨️_3D_Printing-161b22?style=for-the-badge" />
 
 </div>
 

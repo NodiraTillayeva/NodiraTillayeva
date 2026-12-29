@@ -24,6 +24,7 @@
 <img src="https://img.shields.io/badge/Air_Quality-0369a1?style=flat-square" />
 <img src="https://img.shields.io/badge/CubeSats-6d28d9?style=flat-square" />
 <br>
+<a href="https://narasama.org"><img src="https://img.shields.io/badge/narasama.org-2f7d32?style=flat-square&logo=googlechrome&logoColor=white" /></a>
 <a href="https://orcid.org/0009-0003-0959-401X"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white" /></a>
 <a href="https://www.researchgate.net/profile/Nodira-Tillayeva-2"><img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=flat-square&logo=researchgate&logoColor=white" /></a>
 <a href="https://twitter.com/ntillayeva"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" /></a>
@@ -43,7 +44,8 @@
 I'm an **R&D Engineer at the Center for Space Monitoring and Geoinformation Technologies (Uzcosmos Agency)** in Tashkent, building satellite-based monitoring solutions. I hold an M.Eng. from **Nagoya University** (Ubiquitous Computing Lab), where I developed **BIES**, a framework that fuses Earth observation with human mobility data to understand how cities are actually used.
 
 - 🛰️ **Now:** satellite monitoring & GeoAI at Uzcosmos Agency
-- 👩‍🚀 **Also:** Main Coordinator of **UniSat Uzbekistan**, a nanosatellite programme for young women
+- 🌐 **Also:** UNISEC-Global Point of Contact for Uzbekistan
+- 👩‍🚀 **And:** Main Coordinator of **UniSat Uzbekistan**, a nanosatellite programme for young women
 - 🔬 **Interests:** Earth observation · geo-foundation models · human mobility · air quality · CubeSats
 - 🎨 **Fun fact:** I'm also a digital artist (see ArtStation!)
 

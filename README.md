@@ -159,7 +159,7 @@ If my maps, open-source code or STEM work with girls in Uzbekistan helped you, y
 
 <table>
 <tr>
-<td align="center" width="50%">
+<td align="center" valign="top" width="50%">
 <br>
 <img src="./assets/click-logo.svg" height="32" alt="Click" /><br>
 <sub>🇺🇿 For supporters in Uzbekistan</sub><br><br>
@@ -168,13 +168,13 @@ If my maps, open-source code or STEM work with girls in Uzbekistan helped you, y
 <a href="https://indoor.click.uz/pay?id=0118695&t=0"><img src="https://img.shields.io/badge/Pay_with_Click-0065FF?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZD0iTTM5LjM3MzkgMjAuMTU3MkMzOS4zNzM5IDI3Ljc5NDEgMjcuMjU5NCA0MC4wMDA2IDE5LjY3OTcgNDAuMDAwNkMxMi4xIDQwLjAwMDYgLTAuMDE0NjYzNyAyNy43OTQxIC0wLjAxNDY2MzcgMjAuMTU3MkMtMC4wMTQ2NjM3IDEyLjUyMDMgMTIuMSAwLjMxMzQ3NyAxOS42Nzk3IDAuMzEzNDc3QzI3LjI1OTQgMC4zMTM0NzcgMzkuMzczOSAxMi41MjAzIDM5LjM3MzkgMjAuMTU3MlpNMjcuNTU3MyAyMC4xNTcyQzI3LjU1NzMgMjMuMjEyIDIyLjcxMTMgMjguMDk0NSAxOS42Nzk3IDI4LjA5NDVDMTYuNjQ3NyAyOC4wOTQ1IDExLjgwMTkgMjMuMjEyIDExLjgwMTkgMjAuMTU3MkMxMS44MDE5IDE3LjEwMjUgMTYuNjQ3OSAxMi4yMTk3IDE5LjY3OTcgMTIuMjE5N0MyMi43MTEzIDEyLjIxOTcgMjcuNTU3MyAxNy4xMDI1IDI3LjU1NzMgMjAuMTU3MloiIGZpbGw9IiNmZmZmZmYiLz48L3N2Zz4K&logoColor=white" alt="Pay with Click" /></a>
 <br><br>
 </td>
-<td align="center" width="50%">
+<td align="center" valign="top" width="50%">
 <br>
 <img src="./assets/patreon-logo.svg" height="32" alt="Patreon" /><br>
 <sub>🌍 From anywhere in the world</sub><br><br>
 <img src="./assets/patreon-qr.svg" width="160" alt="Patreon QR code" /><br><br>
-<sub>💳 Membership or one-time tip, by card or PayPal</sub><br><br>
-<a href="https://www.patreon.com/c/narasama"><img src="https://img.shields.io/badge/Support_on_Patreon-1a1a1a?style=for-the-badge&logo=patreon&logoColor=white" alt="Support on Patreon" /></a>
+<sub>💳 Membership or tip → card or PayPal</sub><br><br>
+<a href="https://www.patreon.com/c/narasama"><img src="https://img.shields.io/badge/Support_on_Patreon-FF424D?style=for-the-badge&logo=patreon&logoColor=white" alt="Support on Patreon" /></a>
 <br><br>
 </td>
 </tr>

@@ -153,6 +153,21 @@ I teach satellites to understand how people actually live in cities, by fusing E
 
 <div align="center">
 
+## ☕ Support Me
+
+If my maps, open-source code or STEM work with girls in Uzbekistan helped you, you can support me through Click 💙
+
+<a href="https://indoor.click.uz/pay?id=0118695&t=0"><img src="https://img.shields.io/badge/♥_Support_me_with-Click-0066FF?style=for-the-badge&labelColor=161b22" /></a>
+
+<img src="./assets/click-qr.svg" width="150" alt="Click QR code" /><br>
+<sub>Scan with the Click app · or dial <code>*880*0118695*amount#</code></sub>
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" height="6" />
+
+<div align="center">
+
 ## 📊 GitHub Activity
 
 <img src="https://streak-stats.demolab.com?user=NodiraTillayeva&theme=tokyonight&hide_border=true&background=0D1117" />

@@ -160,7 +160,7 @@ If my maps, open-source code or STEM work with girls in Uzbekistan helped you, y
 <a href="https://indoor.click.uz/pay?id=0118695&t=0"><img src="https://img.shields.io/badge/♥_Support_me_with-Click-0066FF?style=for-the-badge&labelColor=161b22" /></a>
 
 <img src="./assets/click-qr.svg" width="150" alt="Click QR code" /><br>
-<sub>Scan with the Click app · or dial <code>*880*0118695*amount#</code></sub>
+<sub>Scan with the Click app · or dial <code>&#42;880&#42;0118695&#42;amount#</code></sub>
 
 </div>
 
